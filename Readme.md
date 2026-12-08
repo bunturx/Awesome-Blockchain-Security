@@ -121,6 +121,7 @@ Capture the Flag (CTF) is a special kind of information security competitions
 - [EthTx Transaction Decoder](https://ethtx.info/):EthTx is an open source decoder of blockchain transactions.
 - [Online Solidity Decompiler](https://www.ethervm.io/decompile)
 - [FreezeRadar](https://freezeradar.com/): Checks wallet addresses for USDT/USDC/PAXG issuer blacklist (freeze) status and sanctions exposure, with a live feed of freeze/release events.
+- [IMBA Wallet KYT & Agent MCP](https://api-docs.imbawallet.com/agent): Ed25519-signed API and hosted Streamable HTTP MCP (`https://github.com/IMBAwallet/agent-mcp`) offering paid KYT crypto address risk screening for TRON USDT (`tron_usdt`), Ethereum (`eth`), and Bitcoin (`btc`), plus spend-only virtual cards with zero crypto-withdrawal endpoints.
 
 ## Scam Identifiers
 - [Token Sniffer](https://tokensniffer.com): This site scans contracts for known scams, computes helpful token metrics, and maintains a list of scams

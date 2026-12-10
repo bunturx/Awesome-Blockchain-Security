@@ -121,6 +121,7 @@ Capture the Flag (CTF) is a special kind of information security competitions
 - [EthTx Transaction Decoder](https://ethtx.info/):EthTx is an open source decoder of blockchain transactions.
 - [Online Solidity Decompiler](https://www.ethervm.io/decompile)
 - [FreezeRadar](https://freezeradar.com/): Checks wallet addresses for USDT/USDC/PAXG issuer blacklist (freeze) status and sanctions exposure, with a live feed of freeze/release events.
+- [SafeToCall](https://safetocall.xyz/): Read-only pre-send check of an EVM token or contract (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC): simulated buy/sell (honeypot, taxes), owner powers, recent proxy upgrade, queued timelock change. Verdict no_flags_found / caution / stop plus a list of what was not checked; not an audit. Free remote [MCP](https://safetocall.xyz/mcp) and HTTP API.
 
 ## Scam Identifiers
 - [Token Sniffer](https://tokensniffer.com): This site scans contracts for known scams, computes helpful token metrics, and maintains a list of scams

@@ -31,6 +31,9 @@ Monero block explorer
 - [XMRChain](https://xmrchain.net/)
 - [Blockchair Monero](https://blockchair.com/es/monero)
 
+Nano (XNO) block explorer
+- [Nanexplorer](https://nanexplorer.com/)
+
 Web Descentralized Explorer
 - [Blockscan](https://blockscan.com/)
 

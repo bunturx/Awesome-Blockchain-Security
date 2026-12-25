@@ -112,6 +112,7 @@ Capture the Flag (CTF) is a special kind of information security competitions
 |sFuzz|[link](https://sfuzz.github.io/) |Efficient fuzzer inspired from AFL to find common vulnerabilities.|
 |Vertigo|[link](https://sfuzz.github.io/)| Mutation Testing for Ethereum Smart Contracts.|
 |Solidity Visual Developer|[link](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-visual-auditor)|This extension contributes security centric syntax and semantic highlighting, a detailed class outline, specialized views, advanced Solidity code insights and augmentation to Visual Studio Code.|
+|nyxsynth-pqc-x402-bench|[link](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench)|Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768 / ML-DSA-65) benchmark, scoped AI agent mandate verification, and TLA+ BFT audit surface (MIT).|
 |tintinweb|[link](https://marketplace.visualstudio.com/publishers/tintinweb)|Visual Studio Code Extensions by tintinweb|
 
 ## Online Tools

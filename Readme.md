@@ -49,6 +49,7 @@ Web Descentralized Explorer
 - [SigmaPrime Blog, Solidity Security](https://blog.sigmaprime.io/solidity-security.html): Comprehensive list of known attack vectors and common anti-patterns.
 - [Introducción a Hacking y Seguridad de Smart Contracts en Ethereum](https://www.youtube.com/watch?v=sqjHodAj5Xc&list=PLTqiwJDd_R8yHOvteko_DmUxUTMHnlfci): Training of 4+ hours by [Martin Abbatemarco](https://twitter.com/tinchoabbate)
 - [Introducción a Ethereum Development](https://www.youtube.com/watch?v=zoJb3G8TQcE&list=PLTqiwJDd_R8y9pfUBjhkVa1IDMwyQz-fU): by [Martin Triay](https://twitter.com/martriay)
+- [How to read a smart-contract audit report](https://defi-due-diligence.com/blog/how-to-read-a-smart-contract-audit-report/): A method for reading an audit report from scope to finding status, and for checking that the code it describes is the code deployed.
 
 ## Smart Contracts Languajes
 #### Solidity

@@ -131,6 +131,7 @@ Capture the Flag (CTF) is a special kind of information security competitions
 - [Honeypot Detector for BSC Network](https://honeypot.is/)
 - [Bad Bitcoin.org](https://badbitcoin.org/)
 - [CryptoStrapon Scam Detector](https://cryptostrapon.com/scam-detector): Free AI scam checker for messages, links and wallet addresses, with Ethereum and TRON on-chain checks. No sign-up
+- [web3-safety-mcp](https://github.com/R7lab/web3-safety-mcp): Open-source zero-API-key MCP server (MIT, pure Python stdlib, Docker/stdio/HTTP) for pre-trade token honeypot/rug checks (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, Solana), wallet risk/sanctions screening, and stablecoin depeg alerts.
 
 ## Conferences
 
